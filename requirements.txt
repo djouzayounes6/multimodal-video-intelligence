@@ -1,0 +1,7 @@
+torch
+clip-openai
+opencv-python-headless
+faiss-cpu
+Pillow
+streamlit
+pytest
